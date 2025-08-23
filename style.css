@@ -7,28 +7,20 @@
 body {
     font-family: 'Outfit', sans-serif;
     background-color: hsl(212, 45%, 89%);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    place-items: center;
     min-height: 100vh;
-    padding: 1.5rem;
+
 }
 
-.card-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex: 1;
-}
 
 .card {
     background-color: hsl(0, 0%, 100%);
     border-radius: 20px;
-    padding: 1rem 1rem 2.5rem;
+    padding: 1rem;
     max-width: 20rem;
     text-align: center;
-    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.0477);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
 .qr-img {
@@ -52,13 +44,12 @@ body {
     font-weight: 400;
     color: hsl(216, 15%, 48%);
     line-height: 1.4;
-    padding: 0 1rem;
 }
 
 .attribution {
    font-size: 11px;
     text-align: center;
-    margin-top: auto;
+    margin-top: 20px;
 }
 
 .attribution a {
@@ -69,8 +60,8 @@ body {
 
 @media (min-width: 768px) {
     .card {
-        max-width: 22.5rem;
-        padding: 1.25rem 1.25rem 2.5rem;
+       padding: 1.25rem;
+       max-width: 22.5rem;
     }
 
     .heading {
@@ -79,23 +70,3 @@ body {
 }
 
 
-@media (max-width: 400px) {
-    body {
-        padding: 1rem;
-    }
-
-    .card {
-        max-width: 100%;
-        padding: 1rem 1rem 2rem;
-    }
-
-    .heading {
-        font-size: 1.25rem;
-        padding: 0 0.75rem;
-    }
-
-    .desc {
-        font-size: 14px;
-        padding: 0 0.75rem;
-    }
-}
